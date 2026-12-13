@@ -1,15 +1,27 @@
-# Parallax Projection Studio 1.0.0
+# Parallax Projection Studio 1.1.0
 
 [Download Parallax.exe for Windows x64](https://github.com/djahriman/Parallax/releases/latest/download/Parallax.exe) · [Licence](LICENSE.txt) · [Third-party notices](NOTICES.txt)
 
 Map video onto physical surfaces, adjust corners, draw projector masks and mix local files with live inputs. Parallax supports Spout, [NDI®](https://ndi.video/), HLS, camera and screen capture. NDI® is a registered trademark of Vizrt NDI AB.
 
+## Introductory prices
+
+Choose a perpetual licence. Prices are in Australian dollars and may increase after the introductory offer.
+
+| Computers | One-time price | PayPal |
+| --- | ---: | --- |
+| 1 | A$49 | [Buy for one computer](https://paypal.me/djahriman/49AUD) |
+| 3 | A$119 total | [Buy for three computers](https://paypal.me/djahriman/119AUD) |
+
+Check the recipient **@djahriman**, amount and AUD currency in PayPal. Pay once for the three-computer pack. Activation is handled by email after payment verification.
+
 ## Start and activate
 
 1. Download Parallax.exe from Releases. Review the licence terms. Open the executable on 64-bit Windows with Edge or Chrome. No Python installation is needed. This release is unsigned. Compare the SHA-256 hash with SHA256SUMS.txt before running.
 2. Try the editor and projector. In demo mode the projector displays **PARALLAX · DEMO**.
-3. Select **Demo · Activate**. Click [ahrimanrules@hotmail.com](mailto:ahrimanrules@hotmail.com) inside the app to start an email with your PLX1 request code, or copy the code into an email yourself. Review the message and send it privately. Do not post your code or unlock key in a public issue.
-4. Paste the PLXK1 key you receive and select **Activate this PC**. The watermark disappears immediately. Verification is offline. The licence is perpetual for the Windows installation that generated the request. If you reinstall Windows, contact the seller for a replacement.
+3. Select **Buy / Activate** and choose your licence. If you have already paid on GitHub, skip the payment step in the app.
+4. Email your PLX1 request code and PayPal transaction ID to [ahrimanrules@hotmail.com](mailto:ahrimanrules@hotmail.com). The app can draft this email. For three computers, copy each PC’s own request code into the form. You may send the remaining codes later with the same transaction ID. Keep transaction details, request codes and keys out of public issues.
+5. After payment verification, you receive one PLXK1 key per computer. Paste each key into its matching PC and select **Activate this PC**. The watermark disappears immediately. Verification is offline. Existing keys continue to work. If you reinstall Windows, contact the seller for a replacement.
 
 The editor runs on this PC at http://127.0.0.1:48172. Close the editor after saving. Its local helper exits about 90 seconds later.
 
