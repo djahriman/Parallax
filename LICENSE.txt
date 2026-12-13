@@ -1,4 +1,4 @@
-Parallax Projection Studio 1.0.0
+Parallax Projection Studio 1.1.0
 End-user licence for Windows
 
 Copyright 2026 Parallax Projection Studio contributors. All rights reserved.
@@ -7,13 +7,13 @@ By using Parallax you agree to these terms. If you disagree, do not use the appl
 
 Demo and licensed use
 
-You may download and use the official executable with its demo watermark. A valid unlock key gives the recipient a perpetual, non-exclusive right to use this release without the watermark on one Windows installation, including for commercial projection. Reinstalling Windows may change your request code. Contact the seller to request a replacement. Keep the unlock key private. You remain responsible for securing rights to any media you use.
+You may download and use the official executable with its demo watermark. The single-computer licence covers one installation. The three-computer licence covers up to three installations in a single purchase. Each installation needs its own request code and unlock key. A valid unlock key gives the recipient a perpetual, non-exclusive right to use this release without the watermark on one Windows installation, including for commercial projection. Reinstalling Windows may change your request code. Contact the seller to request a replacement. Keep the unlock key private. You remain responsible for securing rights to any media you use.
 
 You may share the official download link. You may not resell, modify, redistribute or sublicense the proprietary application, distribute keys, or defeat activation or watermarking. This licence does not transfer ownership or grant rights to the source. Restrictions apply only to the extent permitted by law.
 
 Privacy
 
-The request code is a stable, product-specific digest derived locally from your Windows installation ID. Treat it as a device identifier. Parallax does not automatically send it to the seller. If you email it, the seller receives that code and your email details to process the licence. The unlock key is stored locally for the current Windows user. Local projects can contain copies of imported media. Live sources and third-party services may communicate over the network.
+The request code is a stable, product-specific digest derived locally from your Windows installation ID. Treat it as a device identifier. Parallax does not automatically send it to the seller. When you choose to email the seller, the seller receives the request codes, payment reference and email details you supply to process your order. PayPal handles payments separately. Parallax does not receive your payment credentials. The unlock key is stored locally for the current Windows user. Local projects can contain copies of imported media. Live sources and third-party services may communicate over the network.
 
 Third-party video technology
 
