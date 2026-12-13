@@ -1,5 +1,7 @@
 # Parallax Projection Studio 1.1.0
 
+Preview - https://x.com/iservicemedia/status/2132024851447894126
+
 [Download Parallax.exe for Windows x64](https://github.com/djahriman/Parallax/releases/latest/download/Parallax.exe) · [Licence](LICENSE.txt) · [Third-party notices](NOTICES.txt)
 
 Map video onto physical surfaces, adjust corners, draw projector masks and mix local files with live inputs. Parallax supports Spout, [NDI®](https://ndi.video/), HLS, camera and screen capture. NDI® is a registered trademark of Vizrt NDI AB.
