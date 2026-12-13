@@ -1,0 +1,24 @@
+Parallax Projection Studio 1.0.0
+End-user licence for Windows
+
+Copyright 2026 Parallax Projection Studio contributors. All rights reserved.
+
+By using Parallax you agree to these terms. If you disagree, do not use the application. These terms cover the Parallax application. The separate licences in NOTICES.txt govern third-party components and prevail where they grant additional rights.
+
+Demo and licensed use
+
+You may download and use the official executable with its demo watermark. A valid unlock key gives the recipient a perpetual, non-exclusive right to use this release without the watermark on one Windows installation, including for commercial projection. Reinstalling Windows may change your request code. Contact the seller to request a replacement. Keep the unlock key private. You remain responsible for securing rights to any media you use.
+
+You may share the official download link. You may not resell, modify, redistribute or sublicense the proprietary application, distribute keys, or defeat activation or watermarking. This licence does not transfer ownership or grant rights to the source. Restrictions apply only to the extent permitted by law.
+
+Privacy
+
+The request code is a stable, product-specific digest derived locally from your Windows installation ID. Treat it as a device identifier. Parallax does not automatically send it to the seller. If you email it, the seller receives that code and your email details to process the licence. The unlock key is stored locally for the current Windows user. Local projects can contain copies of imported media. Live sources and third-party services may communicate over the network.
+
+Third-party video technology
+
+NDI® is a registered trademark of Vizrt NDI AB. https://ndi.video/
+NDI software copyright NDI, Inc. and Vizrt NDI AB, as applicable. All rights reserved.
+Use the bundled NDI components only as part of Parallax. Do not copy, separate, sublicense, rent, transfer or distribute them independently. Do not attempt to reverse engineer, decompile, disassemble or derive their source code or protocols, including network traffic and internal communications. Do not work around technical limitations or remove, obscure or change proprietary notices. Comply with applicable US export laws, including restrictions on direct and indirect exports. Any third-party developer using this product to develop another product must comply with the applicable NDI SDK agreement, maintain full and current NDI compatibility and pass through the requirements of its section 3(d) in their own end-user agreement. See https://ndi.link/ndisdk_license.
+
+To the extent permitted by law, the software is supplied as is, without warranties of any kind. NDI and its licensors give no warranties and disclaim liability for all damages resulting from use of the application or its components, including direct, indirect, incidental and consequential damages. To the extent permitted by law the Parallax publisher disclaims liability for loss or damage arising from use. Nothing here excludes rights or remedies that cannot lawfully be excluded.
